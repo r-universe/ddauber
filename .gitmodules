@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/ddauber/ddauber.r-universe.dev
 	branch = HEAD
+[submodule "r4np"]
+	path = r4np
+	url = https://github.com/ddauber/r4np
