@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/ddauber/ddauber.r-universe.dev
 	branch = HEAD
+[submodule "pkginspectr"]
+	path = pkginspectr
+	url = https://github.com/ddauber/pkginspectr
 [submodule "r4np"]
 	path = r4np
 	url = https://github.com/ddauber/r4np
